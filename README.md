@@ -12,7 +12,7 @@
 
 [作品集 · Portfolio](https://qiyuhuating.github.io/qiyuhuating/)　·　[开源贡献](https://github.com/pulls?q=is%3Apr+author%3Aqiyuhuating)　·　[全部仓库](https://github.com/qiyuhuating?tab=repositories)
 
-## 正在开发 <sub> / Selected work</sub>
+## 代表作品 <sub> / Selected work</sub>
 
 ### [颐和](https://github.com/qiyuhuating/yihe-health) · 智慧养老管理
 
@@ -36,18 +36,41 @@
 
 [架构与文档](https://github.com/qiyuhuating/zhiyuan#readme)　·　[版本发布](https://github.com/qiyuhuating/zhiyuan/releases)
 
-## 系统实验 <sub> / Lab</sub>
+### [Axiom Agent](https://github.com/qiyuhuating/axiom-agent) · 本地工程工作台
 
-从故障恢复、分布式共识到索引结构与协同编辑，通过小型系统观察关键机制。
+基于 Pi 与 DeepSeek Harness 组件的本地工程智能体工作台，探索可恢复会话、文件编辑、终端、团队编排与独立任务运行时。
 
-| 项目 | 研究方向 | 交互体验 |
+<sub>Pi · React · Node.js · Rust · Tauri · Preview</sub>
+
+[项目文档](https://github.com/qiyuhuating/axiom-agent#readme)　·　[版本发布](https://github.com/qiyuhuating/axiom-agent/releases)
+
+## 系统实验 <sub> / Research lab</sub>
+
+围绕可靠性与分布式协议建立可重复的实验环境，观察故障、检查状态并验证恢复过程。
+
+### [Faultline](https://github.com/qiyuhuating/faultline-lab) · 持久化任务执行
+
+通过真实 Worker 进程崩溃、租约接管与旧令牌拒绝，观察单机任务执行器的恢复行为。探索持久化队列、栅栏令牌、幂等回执及故障诊断。
+
+[故障轨迹](https://qiyuhuating.github.io/faultline-lab/)　·　[设计与验证](https://github.com/qiyuhuating/faultline-lab#readme)
+
+### [Quorum Lab](https://github.com/qiyuhuating/quorum-lab) · 分布式共识
+
+在五节点 Raft 模拟环境中逐事件观察选举、日志复制、网络分区与恢复，并通过确定性回放复现实验。
+
+[在线实验](https://qiyuhuating.github.io/quorum-lab/)　·　[架构与测试](https://github.com/qiyuhuating/quorum-lab#readme)
+
+<sub>Faultline 的在线页面回放已录制轨迹；Quorum Lab 使用模拟网络与时钟，并非生产级 Raft 实现。</sub>
+
+<details>
+<summary>更多实验 / Other experiments</summary>
+
+| 项目 | 方向 | 演示 |
 | :--- | :--- | :--- |
-| [Faultline](https://github.com/qiyuhuating/faultline-lab) | 持久化任务队列、租约、栅栏令牌与故障恢复 | [轨迹回放](https://qiyuhuating.github.io/faultline-lab/) |
-| [Quorum Lab](https://github.com/qiyuhuating/quorum-lab) | Raft 共识、网络分区与确定性回放 | [在线实验](https://qiyuhuating.github.io/quorum-lab/) |
-| [skipverse](https://github.com/qiyuhuating/skipverse) | HNSW 向量检索、WAL、快照恢复与量化 | [检索演示](https://qiyuhuating.github.io/skipverse/) |
-| [contrapunctus](https://github.com/qiyuhuating/contrapunctus) | Fugue Max Tree CRDT、并发编辑与副本收敛 | [协同实验](https://qiyuhuating.github.io/contrapunctus/) |
+| [skipverse](https://github.com/qiyuhuating/skipverse) | HNSW、WAL 与向量量化 | [检索演示](https://qiyuhuating.github.io/skipverse/) |
+| [contrapunctus](https://github.com/qiyuhuating/contrapunctus) | Fugue Max Tree CRDT 与协同编辑 | [在线实验](https://qiyuhuating.github.io/contrapunctus/) |
 
-<sub>在线演示包含模拟环境或预录制轨迹，具体实现范围与验证方法见各项目文档。</sub>
+</details>
 
 ## 技术方向 <sub> / Focus</sub>
 
@@ -56,6 +79,12 @@
 | 系统工程 | 存储引擎、事务处理、并发调度、分布式系统、编译器 |
 | 性能工程 | 尾延迟、内存布局、资源消耗与真实用户体验 |
 | 智能体工程 | 上下文管理、工具调用、长期记忆与可恢复的执行状态 |
+
+## 工程实践 <sub> / Practice</sub>
+
+以真实使用场景为出发点，优先保证正确性与稳定性，再依据实际测量改善性能。将故障复现、边界验证与维护成本纳入设计决策。
+
+[浏览开源贡献](https://github.com/pulls?q=is%3Apr+author%3Aqiyuhuating)　·　[完整作品集](https://qiyuhuating.github.io/qiyuhuating/)
 
 ---
 
