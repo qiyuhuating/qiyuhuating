@@ -94,25 +94,12 @@
 
 ### 已合并的代表性贡献
 
-| 项目 | 贡献方向 | 示例 |
+| 项目 | 贡献方向 | PR |
 | :--- | :--- | :--- |
-| [radare2](https://github.com/radareorg/radare2) | 二进制分析、支配树计算与 ARM 调试 | [#27435](https://github.com/radareorg/radare2/pull/27435) |
-| [RustFS](https://github.com/rustfs/rustfs) | 限制通配符匹配的最坏情况开销 | [#9486](https://github.com/rustfs/rustfs/pull/9486) |
-| [V](https://github.com/vlang/v) | 消除字符串查找中的重复扫描 | [#32361](https://github.com/vlang/v/pull/32361) |
-| [AFL++](https://github.com/AFLplusplus/AFLplusplus) | 模糊测试运行时兼容性 | [#2909](https://github.com/AFLplusplus/AFLplusplus/pull/2909) |
-| [util-linux](https://github.com/util-linux/util-linux) | 挂载工具安全策略及字段转义 | [#4687](https://github.com/util-linux/util-linux/pull/4687) |
-| [uutils/coreutils](https://github.com/uutils/coreutils) | 保留标准输入参数语义 | [#15716](https://github.com/uutils/coreutils/pull/15716) |
-| [OpenHarness](https://github.com/HKUDS/OpenHarness) | 会话恢复、记忆扫描与配置持久化 | [#375](https://github.com/HKUDS/OpenHarness/pull/375) |
-| [avante.nvim](https://github.com/avante-corp/avante.nvim) | 准确切换模型服务商 | [#3409](https://github.com/avante-corp/avante.nvim/pull/3409) |
-
-<details>
-<summary>其他已合并贡献</summary>
-
-- [Algo #15057](https://github.com/trailofbits/algo/pull/15057)：Ubuntu Pro 安全更新来源。
-- [DocsGPT #3059](https://github.com/arc53/DocsGPT/pull/3059)：Context7 MCP 连接器配置。
-- [Dex #553](https://github.com/exmergo/dex/pull/553)：结构校验错误定位。
-
-</details>
+| [util-linux](https://github.com/util-linux/util-linux) | Linux 基础系统工具：保留挂载工具的 `AT_SECURE` 安全策略 | [#4687](https://github.com/util-linux/util-linux/pull/4687) |
+| [radare2](https://github.com/radareorg/radare2) | 二进制分析：支配树区间的惰性构建 | [#27435](https://github.com/radareorg/radare2/pull/27435) |
+| [AFL++](https://github.com/AFLplusplus/AFLplusplus) | 模糊测试：QASan 对不透明 `FILE` 类型的 libc 兼容性 | [#2909](https://github.com/AFLplusplus/AFLplusplus/pull/2909) |
+| [uutils/coreutils](https://github.com/uutils/coreutils) | Rust 基础命令行工具：保留标准输入参数语义 | [#15716](https://github.com/uutils/coreutils/pull/15716) |
 
 [GitHub 原生贡献日历](https://github.com/qiyuhuating#js-contribution-activity) · [Suining 协作记录](https://github.com/WatchTestCs/smart-elderly-watch-management/pulls?q=is%3Apr+author%3Aqiyuhuating)
 
