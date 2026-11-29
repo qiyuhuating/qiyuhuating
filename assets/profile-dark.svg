@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-labelledby="title desc">
+<title id="title">Qiyu — Systems, performance and agents</title><desc id="desc">An abstract graph connects storage, execution and reliability.</desc>
+<rect x=".5" y=".5" width="879" height="219" rx="12" fill="#11171b" stroke="#30403e"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" fill="#e8ecea">
+<text x="36" y="42" font-size="12" letter-spacing="2.6" fill="#a2b0ae">QIYU / ENGINEERING NOTES</text>
+<text x="34" y="94" font-size="38" font-weight="600" letter-spacing="-1.1">Build. Measure. Refine.</text>
+<text x="36" y="126" font-size="15" fill="#a2b0ae">Systems that can be understood and verified.</text>
+<path d="M36 157H420" stroke="#30403e"/>
+<text x="36" y="184" font-size="12" letter-spacing="1.4" fill="#82b9ad">SYSTEMS</text><text x="142" y="184" font-size="12" letter-spacing="1.4" fill="#82b9ad">PERFORMANCE</text><text x="292" y="184" font-size="12" letter-spacing="1.4" fill="#82b9ad">AGENTS</text>
+</g>
+<g fill="none" stroke="#30403e" stroke-width="1">
+<path d="M522 30H846M522 70H846M522 110H846M522 150H846M522 190H846M540 20V200M590 20V200M640 20V200M690 20V200M740 20V200M790 20V200M840 20V200" opacity=".45"/>
+<path d="M540 150L590 70L690 110L790 30M540 150L640 190L690 110L790 150L840 70M590 70L640 30L690 110M640 190L740 190L790 150" stroke="#82b9ad" stroke-width="1.5"/>
+<circle cx="690" cy="110" r="37" stroke-dasharray="3 5"/><circle cx="690" cy="110" r="53" opacity=".5"/>
+</g>
+<g fill="#172725" stroke="#82b9ad" stroke-width="1.6"><circle cx="540" cy="150" r="5"/><circle cx="590" cy="70" r="6"/><circle cx="640" cy="30" r="4"/><circle cx="640" cy="190" r="5"/><circle cx="740" cy="190" r="4"/><circle cx="790" cy="30" r="5"/><circle cx="790" cy="150" r="6"/><circle cx="840" cy="70" r="4"/></g>
+<circle cx="690" cy="110" r="12" fill="#82b9ad"/><circle cx="690" cy="110" r="5" fill="#11171b"/>
+</svg>
