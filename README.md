@@ -1,52 +1,47 @@
-# 你好，我是祈雨
+# 祈雨
 
-我正在学习软件工程，持续探索**可靠性、分布式系统、存储与搜索**。
+软件工程在读，关注系统性能、可靠性与智能体工程。
 
-我更关心系统在真实约束和故障下的表现：不仅让功能运行起来，也希望能够**观察过程、复现问题、验证结果**。
+我喜欢研究系统在真实负载与故障下的行为，并通过可复现的实验、性能分析和源码改进验证设计取舍。
 
-## 置顶项目
+## 正在开发
 
-### [颐和健康](https://github.com/qiyuhuating/yihe-health) · 社区照护与风险管理
+### [颐和 · 智慧养老管理](https://github.com/qiyuhuating/yihe-health)
 
-面向社区照护场景的应用原型，涵盖居民档案、设备信号、用药任务、风险事件和工作人员处置流程。
+面向养老照护场景的设备管理、健康监测与协作工作台，覆盖长者档案、健康数据、SOS 告警及照护处置流程。
 
-后端采用 Python 与 SQLite，着重实现**权限与隐私边界、读写事务隔离、风险事件状态管理及自动化验收**。
+目前重点是事务持久性、并发写入的尾延迟、权限隔离与桌面交互性能。
 
-[在线体验](https://qiyuhuating.github.io/yihe-health/) · [源码与测试](https://github.com/qiyuhuating/yihe-health)
+`Go` · `MySQL 8.4` · `Vue` · `Rust` · `Tauri`
 
-> 在线页面使用浏览器本地模拟数据，不连接真实医疗后端，也不提供医疗诊断。
+[项目文档](https://github.com/qiyuhuating/yihe-health#readme)
 
-### [Faultline](https://github.com/qiyuhuating/faultline-lab) · 故障恢复与任务执行
+### [纸鸢](https://github.com/qiyuhuating/zhiyuan)
 
-可注入故障的本机任务执行实验室。通过真实 Worker 进程崩溃、租约过期与接管、旧令牌提交拒绝等场景，观察系统如何恢复并保持结果一致。
+面向长篇小说、剧本与互动叙事的创作智能体。基于 InkOS 独立维护，以 Pi Agent 为运行内核，持续改进长程上下文、工具执行、历史恢复与本地运行效率。
 
-核心机制包括 **SQLite 持久化队列、租约、栅栏令牌、幂等处理与故障轨迹验证**。
+`TypeScript` · `Rust` · `Tauri` · `Pi Agent`
 
-[故障轨迹演示](https://qiyuhuating.github.io/faultline-lab/) · [架构与验证](https://github.com/qiyuhuating/faultline-lab)
+[项目文档](https://github.com/qiyuhuating/zhiyuan#readme) · [版本发布](https://github.com/qiyuhuating/zhiyuan/releases)
 
-> 公开页面回放已录制的故障轨迹；新的故障实验需要在本地运行。
+## 系统实验
 
-### [skipverse](https://github.com/qiyuhuating/skipverse) · 向量检索引擎
+| 项目 | 研究方向 | 体验 |
+| :--- | :--- | :--- |
+| [Faultline](https://github.com/qiyuhuating/faultline-lab) | 持久化任务队列、租约、栅栏令牌与故障恢复 | [轨迹回放](https://qiyuhuating.github.io/faultline-lab/) |
+| [Quorum Lab](https://github.com/qiyuhuating/quorum-lab) | Raft 共识、网络分区与确定性事件回放 | [在线实验](https://qiyuhuating.github.io/quorum-lab/) |
+| [skipverse](https://github.com/qiyuhuating/skipverse) | HNSW 向量检索、WAL、快照恢复与量化 | [检索演示](https://qiyuhuating.github.io/skipverse/) |
+| [contrapunctus](https://github.com/qiyuhuating/contrapunctus) | Fugue Max Tree CRDT、并发编辑与副本收敛 | [协同实验](https://qiyuhuating.github.io/contrapunctus/) |
 
-使用 TypeScript 实现的向量检索引擎，支持 **HNSW 近似最近邻搜索、预写式日志、快照恢复与向量量化**。
+这些实验提供源码、运行说明与验证入口。模拟环境和生产系统的能力边界以各仓库文档为准。
 
-在线可视化展示搜索如何逐层遍历图索引，并复用引擎本身的检索核心。
+## 技术兴趣
 
-[交互式搜索演示](https://qiyuhuating.github.io/skipverse/) · [源码与接口](https://github.com/qiyuhuating/skipverse)
+- **系统工程**：存储引擎、事务处理、并发调度、分布式系统与编译器。
+- **性能工程**：尾延迟、内存布局、资源占用和真实用户体验。
+- **智能体工程**：工具调用、上下文管理、长期记忆与执行状态持久化。
 
-### [Quorum Lab](https://github.com/qiyuhuating/quorum-lab) · 分布式共识实验室
-
-基于 Raft 协议构建的**五节点确定性共识实验室**。支持模拟网络分区、消息延迟与丢失、节点崩溃，逐事件观察领导者选举、日志复制与故障恢复。
-
-借助**虚拟时钟、故障注入与确定性回放**，将抽象的分布式协议转化为可以检查和复现的实验。
-
-[在线共识实验](https://qiyuhuating.github.io/quorum-lab/) · [架构与测试](https://github.com/qiyuhuating/quorum-lab)
-
-## 其他探索
-
-[**contrapunctus**](https://github.com/qiyuhuating/contrapunctus) · 基于 Fugue Max Tree CRDT 的协同文本引擎，探索并发编辑、乱序消息投递与副本收敛。[体验协同实验](https://qiyuhuating.github.io/contrapunctus/)。
-
-以上项目均提供本地运行方法、测试入口和实现范围说明。我希望让设计取舍有据可查，让系统行为能够被验证，而不是只展示运行成功的一面。
+[开源贡献](https://github.com/pulls?q=is%3Apr+author%3Aqiyuhuating) · [全部仓库](https://github.com/qiyuhuating?tab=repositories)
 
 ---
 
