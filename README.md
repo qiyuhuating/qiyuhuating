@@ -13,23 +13,45 @@
 <details>
 <summary>关于我 · Interests, stack & tools</summary>
 
-### 研究兴趣
+### 研究兴趣 · Interests
 
-- **系统与编译器**：存储引擎、事务持久化、并发调度、分布式协议、编译优化。
-- **性能工程**：算法与数据布局、CPU 缓存、尾延迟、内存占用，以及可复现的性能实验。
-- **智能体与推理系统**：Agent Runtime、上下文管理、工具调度、长期记忆、本地模型推理与异构计算。
+- **系统与编译器**：存储引擎、事务持久化、并发调度、分布式协议、编译器与运行时优化。
+- **性能工程**：算法复杂度、数据布局、CPU 缓存、内存带宽、尾延迟与资源占用。
+- **智能体系统**：Agent Runtime、任务规划、工具调用、上下文编译、长期记忆与可恢复执行。
+- **推理基础设施**：本地模型推理、量化、异构计算，以及 CPU、GPU、NPU 的软硬件协同。
 
-### 技术栈与开发环境
+### 技术栈 · Stack
 
-| 领域 | 技术与工具 |
+| 领域 | 技术 |
 | :--- | :--- |
-| 语言与运行时 | Rust · Go · TypeScript · Python · Node.js |
-| 存储与后端 | MySQL · SQLite · HTTP · Prometheus |
+| 系统与后端 | Rust · Go · Python |
+| 应用与运行时 | TypeScript · JavaScript · Node.js |
+| 数据与存储 | MySQL · SQLite · WAL · 向量检索 |
 | 前端与桌面 | Vue · React · Tauri · WebView2 |
-| 开发环境 | Windows · WSL · Linux · PowerShell · Git · GitHub CLI · GitHub Actions |
-| AI 与智能体 | ChatGPT · Codex · DeepSeek · Pi Agent |
+| 服务与观测 | HTTP · REST API · Prometheus |
+| 开发环境 | Windows · Linux · WSL · PowerShell · Bash |
+| 工程协作 | Git · GitHub · GitHub CLI · GitHub Actions |
 
-我关注 AI 辅助的软件开发、源码分析、性能实验与创作工作流，也研究 Claude Code 等成熟智能体的执行机制。以实际测试、代码审查和上游反馈验证 AI 辅助开发的结果。
+### AI 与开发工具 · AI & Tooling
+
+| 类别 | 工具与生态 |
+| :--- | :--- |
+| AI 编程 | OpenAI Codex · Google Antigravity · Claude Code |
+| 通用模型与研究 | ChatGPT / GPT · Claude · Gemini · DeepSeek |
+| 智能体框架与协议 | Pi Agent · MCP · DeepSeek Harness |
+| 工程工作流 | CLI · 终端 · Git · 自动化验证 · 性能分析 |
+
+关注不同模型与智能体在代码理解、复杂任务执行、上下文利用和工具协作上的实际表现。AI 用于辅助设计、实现、审查与实验；工程结论以代码、测量和可复现结果为依据。
+
+### 工程实践 · Engineering approach
+
+- 从实际工作负载定位瓶颈，优先消除重复计算、无效 I/O、跨层复制与不必要的复杂度。
+- 将正确性、事务持久性与故障恢复作为性能优化的约束，关注 P95 / P99 延迟而非单一吞吐数字。
+- 通过对照实验、回归测试、故障注入及真实使用场景验证改动；开源贡献遵循上游项目的规范与审查流程。
+
+### 近期探索 · Current explorations
+
+围绕低延迟桌面智能体、长程叙事状态管理、数据库提交路径，以及本地推理与异构硬件调度开展实验。
 
 </details>
 
