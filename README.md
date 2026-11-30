@@ -59,33 +59,112 @@
 
 ## 代表作品
 
-**[颐和](https://github.com/qiyuhuating/yihe-health)** · 智慧养老管理
+三个持续维护的工程项目，分别面向养老照护、长篇创作与本地软件开发。
+
+### [颐和](https://github.com/qiyuhuating/yihe-health) · 智慧养老管理
 
 *岁月有伴，日常安宁。*
 
-设备管理、健康监测与照护协作。关注 MySQL 事务持久性、健康数据写入尾延迟、权限隔离、SOS 告警与桌面响应。
+连接长者档案、穿戴设备、健康监测、SOS 告警与照护协作，探索可靠、低延迟且易于使用的养老管理系统。
 
-<sub>Go · MySQL 8.4 · Vue · Rust · Tauri</sub>
+<sub>Go · MySQL 8.4 · Vue · Rust · Tauri · HarmonyOS</sub>
 
-[架构](https://github.com/qiyuhuating/yihe-health/blob/main/docs/ARCHITECTURE.md) · [项目文档](https://github.com/qiyuhuating/yihe-health#readme)
+[系统架构](https://github.com/qiyuhuating/yihe-health/blob/main/docs/ARCHITECTURE.md) · [项目文档](https://github.com/qiyuhuating/yihe-health#readme)
 
-**[纸鸢](https://github.com/qiyuhuating/zhiyuan)** · 创作智能体
+<details>
+<summary>项目详情 · Yihe Health</summary>
+
+**应用场景**
+
+面向养老机构的工作人员与获授权的家属，提供健康档案、设备绑定、健康数据上报、异常告警、照护工单与权限管理。关注真实照护流程中的数据时效和操作体验。
+
+**系统设计**
+
+- Go 服务承载业务 API、授权与事务；MySQL 8.4 作为唯一生产业务数据库。
+- Vue 工作台通过 Tauri / WebView2 提供 Windows 桌面体验，同时支持浏览器访问与独立服务部署。
+- HarmonyOS 手表端负责设备上报，Rust 协议模拟器用于开发与验证；Rust 核心承担部分统计计算。
+
+**工程重点**
+
+减少事务竞争、磁盘同步长尾、无效后台写入与页面重复渲染；在保留持久性和权限隔离的前提下，改善健康数据写入、SOS 响应及桌面交互。
+
+**当前状态**
+
+持续开发，支持源码构建与本地 Compose 部署。实体设备、生产迁移、通知渠道与真实 SOS 值守仍需按实际环境独立验收。
+
+[手表接入](https://github.com/qiyuhuating/yihe-health/blob/main/docs/WATCH_INTEGRATION.md) · [部署说明](https://github.com/qiyuhuating/yihe-health/blob/main/docs/CARE_SERVICE_DEPLOYMENT.md)
+
+</details>
+
+### [纸鸢](https://github.com/qiyuhuating/zhiyuan) · 创作智能体
 
 *一缕清风裁作卷，万重山外放纸鸢。*
 
-基于 InkOS 独立维护，以 Pi Agent 为执行内核。探索长程上下文、增量检索、会话恢复与创作事实一致性，支持 Studio、TUI 和 CLI。
+面向长篇小说、剧本、互动叙事与多语言内容的创作智能体。基于 InkOS 独立维护，以 Pi Agent 为运行内核，探索长程创作中的记忆、状态一致性与执行效率。
 
 <sub>TypeScript · Rust · SQLite · Tauri · Pi Agent</sub>
 
-[架构](https://github.com/qiyuhuating/zhiyuan#架构) · [性能实验](https://github.com/qiyuhuating/zhiyuan#性能实测) · [版本发布](https://github.com/qiyuhuating/zhiyuan/releases)
+[系统架构](https://github.com/qiyuhuating/zhiyuan#架构) · [性能实测](https://github.com/qiyuhuating/zhiyuan#性能实测) · [版本发布](https://github.com/qiyuhuating/zhiyuan/releases)
 
-**[Axiom Agent](https://github.com/qiyuhuating/axiom-agent)** · 本地工程工作台
+<details>
+<summary>项目详情 · Zhiyuan</summary>
 
-复用 Pi 与 DeepSeek Harness 组件，探索文件编辑、终端、可恢复会话、团队编排与独立后台任务。
+**创作能力**
 
-<sub>React · Node.js · Rust · Tauri · Preview</sub>
+支持创作材料导入、世界观与角色管理、章节规划、正文生成、审稿修订及作品导出。Studio、TUI 和 CLI 共用执行内核，支持不同创作阶段选择模型。
 
-[架构](https://github.com/qiyuhuating/axiom-agent#architecture) · [功能覆盖](https://github.com/qiyuhuating/axiom-agent/blob/main/FEATURES.md)
+**系统设计**
+
+- Pi Agent 负责模型交互与工具执行，宿主负责权限确认、任务编排和真实执行回执。
+- JSONL 会话日志、原始工具结果与作品结构化状态作为权威记录，SQLite FTS5 / BM25 提供派生检索索引。
+- 通过增量摘要、内容寻址、字节分页与活跃工具窗口降低重复上下文和历史恢复成本。
+
+**工程重点**
+
+探索长篇叙事的事实与认知一致性、写作与审稿分离、上下文预算、会话恢复和低延迟桌面运行时。性能验证关注本地启动、历史恢复、工具交换处理与资源占用。
+
+**当前状态**
+
+提供 Windows x64 桌面安装包及源码运行方式。已有独立本地对照实验；真实在线模型的创作质量、计费 Token 与整体推理延迟仍需单独验证。
+
+源自 [InkOS](https://github.com/Narcooo/inkos)，保留上游署名与 AGPL-3.0 许可证。
+
+[参考手册](https://github.com/qiyuhuating/zhiyuan/blob/main/docs/README.reference.md) · [桌面版说明](https://github.com/qiyuhuating/zhiyuan/blob/main/docs/desktop.md)
+
+</details>
+
+### [Axiom Agent](https://github.com/qiyuhuating/axiom-agent) · 本地工程工作台
+
+以 Pi 为唯一模型执行内核，复用 DeepSeek Harness 的界面与宿主组件，将代码编辑、终端、会话管理和后台任务整合到本地工程环境中。
+
+<sub>Pi · React · Node.js · Cordis · Rust · Tauri · Preview</sub>
+
+[系统架构](https://github.com/qiyuhuating/axiom-agent#architecture) · [功能覆盖](https://github.com/qiyuhuating/axiom-agent/blob/main/FEATURES.md)
+
+<details>
+<summary>项目详情 · Axiom Agent</summary>
+
+**使用场景**
+
+面向本地软件工程任务，提供文件编辑、Git 差异查看、终端、Pi 原生会话管理、团队编排、定时任务与独立后台执行；保留原始 Pi CLI。
+
+**系统设计**
+
+- React 与复用的 DeepSeek Harness 组件构成交互层，CodeMirror、xterm.js 分别承担编辑与终端界面。
+- Node.js / Cordis 宿主组织服务生命周期与后台任务；Pi RPC 连接原生 Agent 能力。
+- Tauri / WebView2 提供 Windows 桌面宿主，Rust 终端守护进程提供原生 PTY；后台任务使用 SQLite 持久化。
+
+**工程重点**
+
+关注前后台生命周期隔离、任务恢复、日志与状态分页、权限约束、低延迟终端及长时间运行的资源管理。
+
+**当前状态**
+
+Windows x64 预览版本，仍在扩展 GUI 对 Pi 能力及 DeepSeek Harness 宿主服务的覆盖。POSIX 沙箱与进程树实现尚未完成独立验证。
+
+[集成状态](https://github.com/qiyuhuating/axiom-agent/blob/main/DSH-INTEGRATION.md) · [第三方署名](https://github.com/qiyuhuating/axiom-agent/blob/main/THIRD_PARTY_NOTICES.md)
+
+</details>
 
 ## 开源贡献
 
