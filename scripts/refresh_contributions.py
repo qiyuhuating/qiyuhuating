@@ -10,11 +10,11 @@ from xml.etree import ElementTree
 ROOT = Path(__file__).resolve().parents[1]
 SCOPE = "author:qiyuhuating -user:qiyuhuating is:public -repo:WatchTestCs/smart-elderly-watch-management"
 FEATURED = (
-    ("util-linux/util-linux", "util-linux", 4687, "Linux 基础工具：保留挂载工具的 \x60AT_SECURE\x60 安全策略"),
-    ("radareorg/radare2", "radare2", 27435, "二进制分析：支配树区间的惰性构建"),
-    ("AFLplusplus/AFLplusplus", "AFL++", 2909, "模糊测试：QASan 对不透明 \x60FILE\x60 类型的 libc 兼容性"),
-    ("uutils/coreutils", "uutils/coreutils", 15716, "Rust 基础命令行工具：保留标准输入参数语义"),
-    ("rustfs/rustfs", "RustFS", 9486, "S3 兼容对象存储：限制策略通配符匹配的最坏情况开销"),
+    ("util-linux/util-linux", "util-linux", 4687, "Linux 基础工具：保留挂载工具的 \x60AT_SECURE\x60 安全策略", "Linux 系统基础设施。提供挂载、块设备、分区、登录及系统管理等常用底层工具，广泛用于 Linux 发行版。贡献集中在挂载安全策略与状态文件字段转义。"),
+    ("radareorg/radare2", "radare2", 27435, "二进制分析：支配树区间的惰性构建", "面向二进制文件的逆向工程框架，覆盖反汇编、程序分析、调试及自动化脚本。贡献涉及支配树计算、ARM 单步调试与全局变量注册正确性。"),
+    ("AFLplusplus/AFLplusplus", "AFL++", 2909, "模糊测试：QASan 对不透明 \x60FILE\x60 类型的 libc 兼容性", "覆盖率引导的模糊测试框架，由 AFL 演进而来，用于自动发现软件中的崩溃、内存错误及潜在漏洞。贡献涉及 QASan 的 libc 兼容性与 Frida 模式的覆盖率查询时序。"),
+    ("uutils/coreutils", "uutils/coreutils", 15716, "Rust 基础命令行工具：保留标准输入参数语义", "使用 Rust 重写 GNU coreutils 的跨平台项目，目标是在保持命令行行为兼容的同时改善可移植性与内存安全。贡献修复了 expand、unexpand 对标准输入参数的处理。"),
+    ("rustfs/rustfs", "RustFS", 9486, "S3 兼容对象存储：限制策略通配符匹配的最坏情况开销", "基于 Rust 的高性能 S3 兼容对象存储系统，面向大规模非结构化数据及对象存储生态。贡献限制了对抗性输入下访问策略通配符匹配的最坏情况开销。"),
 )
 
 
@@ -92,10 +92,12 @@ def main():
         raise RuntimeError("Inconsistent PR states")
     merged_keys = {(repo(p), p["number"]) for p in merged}
     rows = []
-    for name, label, number, description in FEATURED:
+    descriptions = []
+    for name, label, number, description, overview in FEATURED:
         if (name.lower(), number) not in merged_keys:
             raise RuntimeError(f"Featured PR not verified as merged: {name}#{number}")
         rows.append(f"| [{label}](https://github.com/{name}) | {description} | [#{number}](https://github.com/{name}/pull/{number}) | {counts[name.lower()]} |")
+        descriptions.append(f"**[{label}](https://github.com/{name})**\n\n{overview} [已合并记录](https://github.com/{name}/pulls?q=is%3Apr+is%3Amerged+author%3Aqiyuhuating)。")
     stats = (len(prs), len(merged), opened, closed, len({repo(p) for p in prs}), len(issues), len(counts))
     total, m, o, c, repos, issue_count, merged_repos = stats
     date = datetime.now(timezone.utc).date().isoformat()
@@ -121,6 +123,13 @@ def main():
 | 上游项目 | 修复内容 | 代表 PR | 已合并 PR |
 | :--- | :--- | :--- | ---: |
 {chr(10).join(rows)}
+
+<details>
+<summary>了解这些开源项目 · About the upstream projects</summary>
+
+{(chr(10) * 2).join(descriptions)}
+
+</details>
 
 [GitHub 贡献日历](https://github.com/qiyuhuating#js-contribution-activity) · [Suining 协作记录](https://github.com/WatchTestCs/smart-elderly-watch-management/pulls?q=is%3Apr+author%3Aqiyuhuating)'''
     path = ROOT / "README.md"
