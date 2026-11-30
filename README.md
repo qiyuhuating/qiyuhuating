@@ -10,6 +10,29 @@
 
 从真实工作负载出发，研究系统的延迟、持久化与故障恢复，以可复现的实验检验工程取舍。
 
+<details>
+<summary>关于我 · Interests, stack & tools</summary>
+
+### 研究兴趣
+
+- **系统与编译器**：存储引擎、事务持久化、并发调度、分布式协议、编译优化。
+- **性能工程**：算法与数据布局、CPU 缓存、尾延迟、内存占用，以及可复现的性能实验。
+- **智能体与推理系统**：Agent Runtime、上下文管理、工具调度、长期记忆、本地模型推理与异构计算。
+
+### 技术栈与开发环境
+
+| 领域 | 技术与工具 |
+| :--- | :--- |
+| 语言与运行时 | Rust · Go · TypeScript · Python · Node.js |
+| 存储与后端 | MySQL · SQLite · HTTP · Prometheus |
+| 前端与桌面 | Vue · React · Tauri · WebView2 |
+| 开发环境 | Windows · WSL · Linux · PowerShell · Git · GitHub CLI · GitHub Actions |
+| AI 与智能体 | ChatGPT · Codex · DeepSeek · Pi Agent |
+
+我关注 AI 辅助的软件开发、源码分析、性能实验与创作工作流，也研究 Claude Code 等成熟智能体的执行机制。以实际测试、代码审查和上游反馈验证 AI 辅助开发的结果。
+
+</details>
+
 [作品集](https://qiyuhuating.github.io/qiyuhuating/) · [开源贡献](#开源贡献) · [全部仓库](https://github.com/qiyuhuating?tab=repositories)
 
 ## 代表作品
@@ -120,14 +143,6 @@ Linux 系统基础设施。提供挂载、块设备、分区、登录及系统�
 | 48 次中型读取的活跃结果载荷 | 1,378,984 B | **104,440 B** |
 
 <sub>[原始性能记录与复现方法](https://github.com/qiyuhuating/zhiyuan#性能实测) · Windows 本地基准，不代表模型推理速度、创作质量或计费 Token 的改善。</sub>
-
-## 技术方向
-
-**系统工程** · 存储引擎、事务、并发调度、分布式协议、编译器
-
-**性能工程** · 算法复杂度、CPU 缓存、内存布局、尾延迟、资源占用
-
-**智能体工程** · 任务执行、上下文编译、长期记忆、工具协议、状态恢复
 
 ---
 
