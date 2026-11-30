@@ -1,0 +1,35 @@
+name: Refresh upstream contributions
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/refresh_contributions.py
+      - .github/workflows/contributions.yml
+permissions:
+  contents: write
+concurrency:
+  group: upstream-contribution-snapshot
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check out default branch
+        run: |
+          gh auth setup-git
+          gh repo clone "$GITHUB_REPOSITORY" . -- --depth=1 --branch main
+      - name: Refresh and publish snapshot
+        run: |
+          python3 scripts/refresh_contributions.py
+          git add README.md assets/contributions-light.svg assets/contributions-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh upstream contribution snapshot"
+          git push origin HEAD:main
