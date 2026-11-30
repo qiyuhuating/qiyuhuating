@@ -67,6 +67,7 @@
 | [radare2](https://github.com/radareorg/radare2) | 二进制分析：支配树区间的惰性构建 | [#27435](https://github.com/radareorg/radare2/pull/27435) | 3 |
 | [AFL++](https://github.com/AFLplusplus/AFLplusplus) | 模糊测试：QASan 对不透明 `FILE` 类型的 libc 兼容性 | [#2909](https://github.com/AFLplusplus/AFLplusplus/pull/2909) | 2 |
 | [uutils/coreutils](https://github.com/uutils/coreutils) | Rust 基础命令行工具：保留标准输入参数语义 | [#15716](https://github.com/uutils/coreutils/pull/15716) | 1 |
+| [RustFS](https://github.com/rustfs/rustfs) | S3 兼容对象存储：限制策略通配符匹配的最坏情况开销 | [#9486](https://github.com/rustfs/rustfs/pull/9486) | 1 |
 
 [GitHub 贡献日历](https://github.com/qiyuhuating#js-contribution-activity) · [Suining 协作记录](https://github.com/WatchTestCs/smart-elderly-watch-management/pulls?q=is%3Apr+author%3Aqiyuhuating)
 <!-- contributions:end -->

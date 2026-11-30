@@ -14,6 +14,7 @@ FEATURED = (
     ("radareorg/radare2", "radare2", 27435, "二进制分析：支配树区间的惰性构建"),
     ("AFLplusplus/AFLplusplus", "AFL++", 2909, "模糊测试：QASan 对不透明 \x60FILE\x60 类型的 libc 兼容性"),
     ("uutils/coreutils", "uutils/coreutils", 15716, "Rust 基础命令行工具：保留标准输入参数语义"),
+    ("rustfs/rustfs", "RustFS", 9486, "S3 兼容对象存储：限制策略通配符匹配的最坏情况开销"),
 )
 
 
