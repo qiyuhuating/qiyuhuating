@@ -3,7 +3,7 @@
 <rect x=".5" y=".5" width="879" height="173" rx="10" fill="#11171b" stroke="#30403e"/>
 <g font-family="system-ui,-apple-system,Segoe UI,sans-serif" fill="#e8ecea">
 <text x="28" y="26" font-size="11" letter-spacing="1.8" fill="#a2b0ae">PUBLIC UPSTREAM / CONTRIBUTIONS</text>
-<text x="852" y="26" font-size="11" text-anchor="end" fill="#a2b0ae">2026-12-03 UTC</text>
+<text x="852" y="26" font-size="11" text-anchor="end" fill="#a2b0ae">2026-12-04 UTC</text>
 <text x="28" y="66" font-size="36" font-weight="600">78</text><text x="28" y="87" font-size="11" letter-spacing=".8" fill="#a2b0ae">PULL REQUESTS</text><text x="244" y="66" font-size="36" font-weight="600">21</text><text x="244" y="87" font-size="11" letter-spacing=".8" fill="#a2b0ae">MERGED</text><text x="460" y="66" font-size="36" font-weight="600">43</text><text x="460" y="87" font-size="11" letter-spacing=".8" fill="#a2b0ae">PR REPOSITORIES</text><text x="676" y="66" font-size="36" font-weight="600">12</text><text x="676" y="87" font-size="11" letter-spacing=".8" fill="#a2b0ae">ISSUES</text>
 <path d="M223 37V88M439 37V88M655 37V88" stroke="#30403e"/>
 <defs><clipPath id="bar"><rect x="28" y="111" width="824" height="6" rx="3"/></clipPath></defs>
