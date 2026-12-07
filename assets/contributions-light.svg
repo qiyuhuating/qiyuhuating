@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="174" viewBox="0 0 880 174" role="img" aria-labelledby="t d">
-<title id="t">Public upstream contributions</title><desc id="d">78 PRs: 21 merged, 44 open, 13 closed unmerged; 43 PR repositories, 12 issues, 11 merged PR repositories.</desc>
+<title id="t">Public upstream contributions</title><desc id="d">78 PRs: 21 merged, 43 open, 14 closed unmerged; 43 PR repositories, 12 issues, 11 merged PR repositories.</desc>
 <rect x=".5" y=".5" width="879" height="173" rx="10" fill="#f5f7f5" stroke="#c4d4cc"/>
 <g font-family="system-ui,-apple-system,Segoe UI,sans-serif" fill="#23332f">
 <text x="28" y="26" font-size="11" letter-spacing="1.8" fill="#52655f">PUBLIC UPSTREAM / CONTRIBUTIONS</text>
@@ -7,10 +7,10 @@
 <text x="28" y="66" font-size="36" font-weight="600">78</text><text x="28" y="87" font-size="11" letter-spacing=".8" fill="#52655f">PULL REQUESTS</text><text x="244" y="66" font-size="36" font-weight="600">21</text><text x="244" y="87" font-size="11" letter-spacing=".8" fill="#52655f">MERGED</text><text x="460" y="66" font-size="36" font-weight="600">43</text><text x="460" y="87" font-size="11" letter-spacing=".8" fill="#52655f">PR REPOSITORIES</text><text x="676" y="66" font-size="36" font-weight="600">12</text><text x="676" y="87" font-size="11" letter-spacing=".8" fill="#52655f">ISSUES</text>
 <path d="M223 37V88M439 37V88M655 37V88" stroke="#c4d4cc"/>
 <defs><clipPath id="bar"><rect x="28" y="111" width="824" height="6" rx="3"/></clipPath></defs>
-<g clip-path="url(#bar)"><rect x="28.000" y="111" width="221.846" height="6" fill="#427c6d"/><rect x="249.846" y="111" width="464.821" height="6" fill="#6687a5"/><rect x="714.667" y="111" width="137.333" height="6" fill="#8b9691"/></g>
+<g clip-path="url(#bar)"><rect x="28.000" y="111" width="221.846" height="6" fill="#427c6d"/><rect x="249.846" y="111" width="454.256" height="6" fill="#6687a5"/><rect x="704.103" y="111" width="147.897" height="6" fill="#8b9691"/></g>
 <g font-size="12" fill="#52655f">
 <circle cx="32" cy="139" r="4" fill="#427c6d"/><text x="44" y="143">21 merged</text>
-<circle cx="240" cy="139" r="4" fill="#6687a5"/><text x="252" y="143">44 open</text>
-<circle cx="448" cy="139" r="4" fill="#8b9691"/><text x="460" y="143">13 closed unmerged</text>
+<circle cx="240" cy="139" r="4" fill="#6687a5"/><text x="252" y="143">43 open</text>
+<circle cx="448" cy="139" r="4" fill="#8b9691"/><text x="460" y="143">14 closed unmerged</text>
 <text x="852" y="143" text-anchor="end">11 repos with merges</text>
 </g></g></svg>

@@ -175,7 +175,7 @@ Windows x64 预览版本，仍在扩展 GUI 对 Pi 能力及 DeepSeek Harness �
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg">
-    <img src="./assets/contributions-light.svg" width="880" alt="外部贡献：78 个 PR，21 个已合并，44 个开放，13 个关闭未合并，43 个 PR 仓库，12 个 Issue">
+    <img src="./assets/contributions-light.svg" width="880" alt="外部贡献：78 个 PR，21 个已合并，43 个开放，14 个关闭未合并，43 个 PR 仓库，12 个 Issue">
   </picture>
 </a>
 
