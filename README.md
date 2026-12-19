@@ -6,169 +6,19 @@
 
 # 祈雨 <sub>/ Qiyu</sub>
 
-软件工程在读，关注系统性能、可靠性与智能体运行时。
+**Systems · Performance · Agent Runtimes**
 
-从真实工作负载出发，研究系统的延迟、持久化与故障恢复，以可复现的实验检验工程取舍。
+软件工程在读。我喜欢弄清楚程序为什么慢，系统在什么情况下会出错，以及出错后怎样恢复。
 
-<details>
-<summary>关于我 · Interests, stack & tools</summary>
+最近在做存储和分布式系统实验，也在给长篇创作和本地开发工具写智能体运行时。
 
-### 研究兴趣 · Interests
+I study software engineering, build agent runtimes, and investigate how systems behave under load and recover from failure.
 
-- **系统与编译器**：存储引擎、事务持久化、并发调度、分布式协议、编译器与运行时优化。
-- **性能工程**：算法复杂度、数据布局、CPU 缓存、内存带宽、尾延迟与资源占用。
-- **智能体系统**：Agent Runtime、任务规划、工具调用、上下文编译、长期记忆与可恢复执行。
-- **推理基础设施**：本地模型推理、量化、异构计算，以及 CPU、GPU、NPU 的软硬件协同。
-
-### 技术栈 · Stack
-
-| 领域 | 技术 |
-| :--- | :--- |
-| 系统与后端 | Rust · Go · Python |
-| 应用与运行时 | TypeScript · JavaScript · Node.js |
-| 数据与存储 | MySQL · SQLite · WAL · 向量检索 |
-| 前端与桌面 | Vue · React · Tauri · WebView2 |
-| 服务与观测 | HTTP · REST API · Prometheus |
-| 开发环境 | Windows · Linux · WSL · PowerShell · Bash |
-| 工程协作 | Git · GitHub · GitHub CLI · GitHub Actions |
-
-### AI 与开发工具 · AI & Tooling
-
-| 类别 | 工具与生态 |
-| :--- | :--- |
-| AI 编程 | OpenAI Codex · Google Antigravity · Claude Code |
-| 通用模型与研究 | ChatGPT / GPT · Claude · Gemini · DeepSeek |
-| 智能体框架与协议 | Pi Agent · MCP · DeepSeek Harness |
-| 工程工作流 | CLI · 终端 · Git · 自动化验证 · 性能分析 |
-
-关注不同模型与智能体在代码理解、复杂任务执行、上下文利用和工具协作上的实际表现。AI 用于辅助设计、实现、审查与实验；工程结论以代码、测量和可复现结果为依据。
-
-### 工程实践 · Engineering approach
-
-- 从实际工作负载定位瓶颈，优先消除重复计算、无效 I/O、跨层复制与不必要的复杂度。
-- 将正确性、事务持久性与故障恢复作为性能优化的约束，关注 P95 / P99 延迟而非单一吞吐数字。
-- 通过对照实验、回归测试、故障注入及真实使用场景验证改动；开源贡献遵循上游项目的规范与审查流程。
-
-### 近期探索 · Current explorations
-
-围绕低延迟桌面智能体、长程叙事状态管理、数据库提交路径，以及本地推理与异构硬件调度开展实验。
-
-</details>
-
-[作品集](https://qiyuhuating.github.io/qiyuhuating/) · [开源贡献](#开源贡献) · [全部仓库](https://github.com/qiyuhuating?tab=repositories)
-
-## 代表作品
-
-三个持续维护的工程项目，分别面向养老照护、长篇创作与本地软件开发。
-
-### [颐和](https://github.com/qiyuhuating/yihe-health) · 智慧养老管理
-
-*岁月有伴，日常安宁。*
-
-连接长者档案、穿戴设备、健康监测、SOS 告警与照护协作，探索可靠、低延迟且易于使用的养老管理系统。
-
-<sub>Go · MySQL 8.4 · Vue · Rust · Tauri · HarmonyOS</sub>
-
-[系统架构](https://github.com/qiyuhuating/yihe-health/blob/main/docs/ARCHITECTURE.md) · [项目文档](https://github.com/qiyuhuating/yihe-health#readme)
-
-<details>
-<summary>项目详情 · Yihe Health</summary>
-
-**应用场景**
-
-面向养老机构的工作人员与获授权的家属，提供健康档案、设备绑定、健康数据上报、异常告警、照护工单与权限管理。关注真实照护流程中的数据时效和操作体验。
-
-**系统设计**
-
-- Go 服务承载业务 API、授权与事务；MySQL 8.4 作为唯一生产业务数据库。
-- Vue 工作台通过 Tauri / WebView2 提供 Windows 桌面体验，同时支持浏览器访问与独立服务部署。
-- HarmonyOS 手表端负责设备上报，Rust 协议模拟器用于开发与验证；Rust 核心承担部分统计计算。
-
-**工程重点**
-
-减少事务竞争、磁盘同步长尾、无效后台写入与页面重复渲染；在保留持久性和权限隔离的前提下，改善健康数据写入、SOS 响应及桌面交互。
-
-**当前状态**
-
-持续开发，支持源码构建与本地 Compose 部署。实体设备、生产迁移、通知渠道与真实 SOS 值守仍需按实际环境独立验收。
-
-[手表接入](https://github.com/qiyuhuating/yihe-health/blob/main/docs/WATCH_INTEGRATION.md) · [部署说明](https://github.com/qiyuhuating/yihe-health/blob/main/docs/CARE_SERVICE_DEPLOYMENT.md)
-
-</details>
-
-### [纸鸢](https://github.com/qiyuhuating/zhiyuan) · 创作智能体
-
-*一缕清风裁作卷，万重山外放纸鸢。*
-
-面向长篇小说、剧本、互动叙事与多语言内容的创作智能体。基于 InkOS 独立维护，以 Pi Agent 为运行内核，探索长程创作中的记忆、状态一致性与执行效率。
-
-<sub>TypeScript · Rust · SQLite · Tauri · Pi Agent</sub>
-
-[系统架构](https://github.com/qiyuhuating/zhiyuan#架构) · [性能实测](https://github.com/qiyuhuating/zhiyuan#性能实测) · [版本发布](https://github.com/qiyuhuating/zhiyuan/releases)
-
-<details>
-<summary>项目详情 · Zhiyuan</summary>
-
-**创作能力**
-
-支持创作材料导入、世界观与角色管理、章节规划、正文生成、审稿修订及作品导出。Studio、TUI 和 CLI 共用执行内核，支持不同创作阶段选择模型。
-
-**系统设计**
-
-- Pi Agent 负责模型交互与工具执行，宿主负责权限确认、任务编排和真实执行回执。
-- JSONL 会话日志、原始工具结果与作品结构化状态作为权威记录，SQLite FTS5 / BM25 提供派生检索索引。
-- 通过增量摘要、内容寻址、字节分页与活跃工具窗口降低重复上下文和历史恢复成本。
-
-**工程重点**
-
-探索长篇叙事的事实与认知一致性、写作与审稿分离、上下文预算、会话恢复和低延迟桌面运行时。性能验证关注本地启动、历史恢复、工具交换处理与资源占用。
-
-**当前状态**
-
-提供 Windows x64 桌面安装包及源码运行方式。已有独立本地对照实验；真实在线模型的创作质量、计费 Token 与整体推理延迟仍需单独验证。
-
-源自 [InkOS](https://github.com/Narcooo/inkos)，保留上游署名与 AGPL-3.0 许可证。
-
-[参考手册](https://github.com/qiyuhuating/zhiyuan/blob/main/docs/README.reference.md) · [桌面版说明](https://github.com/qiyuhuating/zhiyuan/blob/main/docs/desktop.md)
-
-</details>
-
-### [Axiom Agent](https://github.com/qiyuhuating/axiom-agent) · 本地工程工作台
-
-以 Pi 为唯一模型执行内核，复用 DeepSeek Harness 的界面与宿主组件，将代码编辑、终端、会话管理和后台任务整合到本地工程环境中。
-
-<sub>Pi · React · Node.js · Cordis · Rust · Tauri · Preview</sub>
-
-[系统架构](https://github.com/qiyuhuating/axiom-agent#architecture) · [功能覆盖](https://github.com/qiyuhuating/axiom-agent/blob/main/FEATURES.md)
-
-<details>
-<summary>项目详情 · Axiom Agent</summary>
-
-**使用场景**
-
-面向本地软件工程任务，提供文件编辑、Git 差异查看、终端、Pi 原生会话管理、团队编排、定时任务与独立后台执行；保留原始 Pi CLI。
-
-**系统设计**
-
-- React 与复用的 DeepSeek Harness 组件构成交互层，CodeMirror、xterm.js 分别承担编辑与终端界面。
-- Node.js / Cordis 宿主组织服务生命周期与后台任务；Pi RPC 连接原生 Agent 能力。
-- Tauri / WebView2 提供 Windows 桌面宿主，Rust 终端守护进程提供原生 PTY；后台任务使用 SQLite 持久化。
-
-**工程重点**
-
-关注前后台生命周期隔离、任务恢复、日志与状态分页、权限约束、低延迟终端及长时间运行的资源管理。
-
-**当前状态**
-
-Windows x64 预览版本，仍在扩展 GUI 对 Pi 能力及 DeepSeek Harness 宿主服务的覆盖。POSIX 沙箱与进程树实现尚未完成独立验证。
-
-[集成状态](https://github.com/qiyuhuating/axiom-agent/blob/main/DSH-INTEGRATION.md) · [第三方署名](https://github.com/qiyuhuating/axiom-agent/blob/main/THIRD_PARTY_NOTICES.md)
-
-</details>
+[作品集 / Portfolio](https://qiyuhuating.github.io/qiyuhuating/) · [开源贡献](#开源贡献) · [系统实验](#系统实验) · [代表作品](#代表作品) · [全部仓库](https://github.com/qiyuhuating?tab=repositories)
 
 ## 开源贡献
 
-围绕系统工具、存储、语言运行时与智能体，参与可复现的正确性、性能与可靠性修复。
+最近在 [Nsh #6804](https://github.com/longbridge/nsh/pull/6804) 中，我让列表在复用行时也复用已计算的单元格布局。这项改动已合并。
 
 <!-- contributions:start -->
 <a href="https://github.com/search?type=issues&q=author%3Aqiyuhuating%20-user%3Aqiyuhuating%20is%3Apublic%20-repo%3AWatchTestCs%2Fsmart-elderly-watch-management%20is%3Apr">
@@ -221,20 +71,42 @@ Linux 系统基础设施。提供挂载、块设备、分区、登录及系统�
 [GitHub 贡献日历](https://github.com/qiyuhuating#js-contribution-activity) · [Suining 协作记录](https://github.com/WatchTestCs/smart-elderly-watch-management/pulls?q=is%3Apr+author%3Aqiyuhuating)
 <!-- contributions:end -->
 
+### 性能优化提案 · Performance proposals
+
+- [Node.js #68391](https://github.com/nodejs/node/pull/68391) — 复用 Readable 流的缓冲区，减少队列压缩时的数据搬移。
+- [SciPy #27261](https://github.com/scipy/scipy/pull/27261) — 优化稀疏图反向 Cuthill–McKee 排序中的邻居排序步骤。
+
+[查看仍开放的上游 PR](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Aqiyuhuating+-user%3Aqiyuhuating&type=pullrequests)
+
 ## 系统实验
 
-| 项目 | 研究内容 | 实验 |
+| 项目 | 想验证的问题 | 动手试试 |
 | :--- | :--- | :--- |
-| [Faultline](https://github.com/qiyuhuating/faultline-lab) | SQLite 持久化队列、进程崩溃、租约接管与幂等回执 | [故障轨迹](https://qiyuhuating.github.io/faultline-lab/) · [验证](https://github.com/qiyuhuating/faultline-lab/blob/main/docs/VERIFICATION.md) |
-| [Quorum Lab](https://github.com/qiyuhuating/quorum-lab) | 五节点 Raft、网络分区、日志复制与确定性回放 | [在线实验](https://qiyuhuating.github.io/quorum-lab/) · [验证](https://github.com/qiyuhuating/quorum-lab/blob/main/docs/validation.md) |
-| [skipverse](https://github.com/qiyuhuating/skipverse) | HNSW、WAL 与向量量化 | [检索演示](https://qiyuhuating.github.io/skipverse/) |
-| [contrapunctus](https://github.com/qiyuhuating/contrapunctus) | Fugue Max Tree CRDT 与协同编辑 | [在线实验](https://qiyuhuating.github.io/contrapunctus/) |
+| [Skipverse](https://github.com/qiyuhuating/skipverse) | 向量量化如何影响 HNSW 的检索结果？ | [检索演示](https://qiyuhuating.github.io/skipverse/) |
+| [Quorum Lab](https://github.com/qiyuhuating/quorum-lab) | 网络分区后，五个 Raft 节点如何重新达成一致？ | [模拟网络分区](https://qiyuhuating.github.io/quorum-lab/) |
+| [Faultline](https://github.com/qiyuhuating/faultline-lab) | 工作进程崩溃后，谁来接手 SQLite 队列中未完成的任务？ | [回放真实故障](https://qiyuhuating.github.io/faultline-lab/) |
+| [Contrapunctus](https://github.com/qiyuhuating/contrapunctus) | 编辑操作乱序到达时，CRDT 如何让各端文本收敛？ | [协同编辑实验](https://qiyuhuating.github.io/contrapunctus/) |
 
-<sub>Faultline 回放已录制的真实进程故障轨迹；Quorum Lab 使用模拟网络与时钟，并非生产级 Raft 实现。</sub>
+## 代表作品
+
+**[纸鸢](https://github.com/qiyuhuating/zhiyuan) · 长篇创作智能体**
+
+基于 [InkOS](https://github.com/Narcooo/inkos) 独立维护。用会话日志和结构化作品状态保存创作进度，让作者重新打开项目时能接着写。[桌面版](https://github.com/qiyuhuating/zhiyuan/releases)
+
+**[Axiom Agent](https://github.com/qiyuhuating/axiom-agent) · 本地开发工作台（预览版）**
+
+以 Pi 执行模型调用和工具操作，复用 DeepSeek Harness 的界面与宿主组件，把代码编辑、终端和后台任务放在同一个工作台里。[集成进度](https://github.com/qiyuhuating/axiom-agent/blob/main/DSH-INTEGRATION.md)
+
+**[颐和](https://github.com/qiyuhuating/yihe-health) · 智慧养老管理**
+
+把手表上报的健康数据、异常告警和照护工单串联起来。重点关注写入延迟和权限隔离，实际设备与 SOS 值守仍需现场验证。[系统架构](https://github.com/qiyuhuating/yihe-health/blob/main/docs/ARCHITECTURE.md)
 
 ## 工程实证
 
-纸鸢独立本地对照实验：
+[Faultline 故障验证](https://github.com/qiyuhuating/faultline-lab/blob/main/docs/VERIFICATION.md) · [Quorum Lab 模拟实验](https://github.com/qiyuhuating/quorum-lab/blob/main/docs/validation.md) · [算法研究](https://github.com/qiyuhuating/algorithm-research)
+
+<details>
+<summary>纸鸢 · Windows 本地性能对照实验</summary>
 
 | 运行路径 | 对照组 | 优化组 |
 | :--- | ---: | ---: |
@@ -244,6 +116,19 @@ Linux 系统基础设施。提供挂载、块设备、分区、登录及系统�
 | 48 次中型读取的活跃结果载荷 | 1,378,984 B | **104,440 B** |
 
 <sub>[原始性能记录与复现方法](https://github.com/qiyuhuating/zhiyuan#性能实测) · Windows 本地基准，不代表模型推理速度、创作质量或计费 Token 的改善。</sub>
+
+</details>
+
+<details>
+<summary>关于我 · About me</summary>
+
+我用 Rust、Go 和 Python 做系统实验，用 TypeScript 和 Node.js 写工具。平时在 Windows 和 Linux / WSL 之间切换。
+
+做优化时，我关心平均值之外的问题：最慢的一批请求花了多久？进程突然退出，已经确认的写入还在吗？
+
+我也用 AI 辅助设计、实现和审查，尽量把结论落实到可复现的测试和测量上。
+
+</details>
 
 ---
 
