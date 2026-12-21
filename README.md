@@ -25,7 +25,7 @@ I study software engineering, build agent runtimes, and investigate how systems 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg">
-    <img src="./assets/contributions-light.svg" width="880" alt="外部贡献：88 个 PR，23 个已合并，40 个开放，25 个关闭未合并，52 个 PR 仓库，12 个 Issue">
+    <img src="./assets/contributions-light.svg" width="880" alt="外部贡献：90 个 PR，23 个已合并，42 个开放，25 个关闭未合并，52 个 PR 仓库，12 个 Issue">
   </picture>
 </a>
 
