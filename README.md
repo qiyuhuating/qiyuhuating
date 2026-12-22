@@ -6,19 +6,24 @@
 
 # 祈雨 <sub>/ Qiyu</sub>
 
-**Systems · Performance · Agent Runtimes**
+软件工程在读，主要做存储、分布式系统和智能体运行时。我喜欢用实验回答两个问题：程序慢在哪里？进程突然退出后，哪些数据还能找回来？
 
-软件工程在读。我喜欢弄清楚程序为什么慢，系统在什么情况下会出错，以及出错后怎样恢复。
+[作品集](https://qiyuhuating.github.io/qiyuhuating/) · [全部仓库](https://github.com/qiyuhuating?tab=repositories)
 
-最近在做存储和分布式系统实验，也在给长篇创作和本地开发工具写智能体运行时。
+## 精选项目
 
-I study software engineering, build agent runtimes, and investigate how systems behave under load and recover from failure.
-
-[作品集 / Portfolio](https://qiyuhuating.github.io/qiyuhuating/) · [开源贡献](#开源贡献) · [系统实验](#系统实验) · [代表作品](#代表作品) · [全部仓库](https://github.com/qiyuhuating?tab=repositories)
+| 项目 | 做了什么 | 体验 |
+| :--- | :--- | :--- |
+| [Skipverse](https://github.com/qiyuhuating/skipverse) | 从零实现向量数据库，对比量化前后 HNSW 检索结果的变化。 | [检索演示](https://qiyuhuating.github.io/skipverse/) |
+| [Quorum Lab](https://github.com/qiyuhuating/quorum-lab) | 在五节点 Raft 集群中模拟网络分区，观察选主和日志同步。 | [模拟故障](https://qiyuhuating.github.io/quorum-lab/) |
+| [纸鸢](https://github.com/qiyuhuating/zhiyuan) | 基于 [InkOS](https://github.com/Narcooo/inkos) 的长篇创作智能体，用会话日志和作品状态恢复写作进度。 | [桌面版](https://github.com/qiyuhuating/zhiyuan/releases) |
 
 ## 开源贡献
 
-最近在 [Nsh #6804](https://github.com/longbridge/nsh/pull/6804) 中，我让列表在复用行时也复用已计算的单元格布局。这项改动已合并。
+在 [Nsh #6804](https://github.com/longbridge/nsh/pull/6804) 中，我让列表复用行时一并复用单元格布局，减少重复计算。改动已合并。
+
+<details>
+<summary>查看贡献统计与更多已合并的 PR</summary>
 
 <!-- contributions:start -->
 <a href="https://github.com/search?type=issues&q=author%3Aqiyuhuating%20-user%3Aqiyuhuating%20is%3Apublic%20-repo%3AWatchTestCs%2Fsmart-elderly-watch-management%20is%3Apr">
@@ -70,63 +75,6 @@ Linux 系统基础设施。提供挂载、块设备、分区、登录及系统�
 
 [GitHub 贡献日历](https://github.com/qiyuhuating#js-contribution-activity) · [Suining 协作记录](https://github.com/WatchTestCs/smart-elderly-watch-management/pulls?q=is%3Apr+author%3Aqiyuhuating)
 <!-- contributions:end -->
-
-### 性能优化提案 · Performance proposals
-
-- [Node.js #68391](https://github.com/nodejs/node/pull/68391) — 复用 Readable 流的缓冲区，减少队列压缩时的数据搬移。
-- [SciPy #27261](https://github.com/scipy/scipy/pull/27261) — 优化稀疏图反向 Cuthill–McKee 排序中的邻居排序步骤。
-
-[查看仍开放的上游 PR](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Aqiyuhuating+-user%3Aqiyuhuating&type=pullrequests)
-
-## 系统实验
-
-| 项目 | 想验证的问题 | 动手试试 |
-| :--- | :--- | :--- |
-| [Skipverse](https://github.com/qiyuhuating/skipverse) | 向量量化如何影响 HNSW 的检索结果？ | [检索演示](https://qiyuhuating.github.io/skipverse/) |
-| [Quorum Lab](https://github.com/qiyuhuating/quorum-lab) | 网络分区后，五个 Raft 节点如何重新达成一致？ | [模拟网络分区](https://qiyuhuating.github.io/quorum-lab/) |
-| [Faultline](https://github.com/qiyuhuating/faultline-lab) | 工作进程崩溃后，谁来接手 SQLite 队列中未完成的任务？ | [回放真实故障](https://qiyuhuating.github.io/faultline-lab/) |
-| [Contrapunctus](https://github.com/qiyuhuating/contrapunctus) | 编辑操作乱序到达时，CRDT 如何让各端文本收敛？ | [协同编辑实验](https://qiyuhuating.github.io/contrapunctus/) |
-
-## 代表作品
-
-**[纸鸢](https://github.com/qiyuhuating/zhiyuan) · 长篇创作智能体**
-
-基于 [InkOS](https://github.com/Narcooo/inkos) 独立维护。用会话日志和结构化作品状态保存创作进度，让作者重新打开项目时能接着写。[桌面版](https://github.com/qiyuhuating/zhiyuan/releases)
-
-**[Axiom Agent](https://github.com/qiyuhuating/axiom-agent) · 本地开发工作台（预览版）**
-
-以 Pi 执行模型调用和工具操作，复用 DeepSeek Harness 的界面与宿主组件，把代码编辑、终端和后台任务放在同一个工作台里。[集成进度](https://github.com/qiyuhuating/axiom-agent/blob/main/DSH-INTEGRATION.md)
-
-**[颐和](https://github.com/qiyuhuating/yihe-health) · 智慧养老管理**
-
-把手表上报的健康数据、异常告警和照护工单串联起来。重点关注写入延迟和权限隔离，实际设备与 SOS 值守仍需现场验证。[系统架构](https://github.com/qiyuhuating/yihe-health/blob/main/docs/ARCHITECTURE.md)
-
-## 工程实证
-
-[Faultline 故障验证](https://github.com/qiyuhuating/faultline-lab/blob/main/docs/VERIFICATION.md) · [Quorum Lab 模拟实验](https://github.com/qiyuhuating/quorum-lab/blob/main/docs/validation.md) · [算法研究](https://github.com/qiyuhuating/algorithm-research)
-
-<details>
-<summary>纸鸢 · Windows 本地性能对照实验</summary>
-
-| 运行路径 | 对照组 | 优化组 |
-| :--- | ---: | ---: |
-| CLI 根帮助启动 | 1,130.76 ms | **56.25 ms** |
-| 4,097 轮历史恢复（21.37 MB） | 146.45 ms | **8.73 ms** |
-| 320 次工具交换回执累计处理 | 1,140.05 ms | **9.13 ms** |
-| 48 次中型读取的活跃结果载荷 | 1,378,984 B | **104,440 B** |
-
-<sub>[原始性能记录与复现方法](https://github.com/qiyuhuating/zhiyuan#性能实测) · Windows 本地基准，不代表模型推理速度、创作质量或计费 Token 的改善。</sub>
-
-</details>
-
-<details>
-<summary>关于我 · About me</summary>
-
-我用 Rust、Go 和 Python 做系统实验，用 TypeScript 和 Node.js 写工具。平时在 Windows 和 Linux / WSL 之间切换。
-
-做优化时，我关心平均值之外的问题：最慢的一批请求花了多久？进程突然退出，已经确认的写入还在吗？
-
-我也用 AI 辅助设计、实现和审查，尽量把结论落实到可复现的测试和测量上。
 
 </details>
 
