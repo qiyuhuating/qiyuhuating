@@ -10,11 +10,14 @@ from xml.etree import ElementTree
 ROOT = Path(__file__).resolve().parents[1]
 SCOPE = "author:qiyuhuating -user:qiyuhuating is:public -repo:WatchTestCs/smart-elderly-watch-management"
 FEATURED = (
-    ("util-linux/util-linux", "util-linux", 4687, "Linux 基础工具：保留挂载工具的 \x60AT_SECURE\x60 安全策略", "Linux 系统基础设施。提供挂载、块设备、分区、登录及系统管理等常用底层工具，广泛用于 Linux 发行版。贡献集中在挂载安全策略与状态文件字段转义。"),
-    ("radareorg/radare2", "radare2", 27435, "二进制分析：支配树区间的惰性构建", "面向二进制文件的逆向工程框架，覆盖反汇编、程序分析、调试及自动化脚本。贡献涉及支配树计算、ARM 单步调试与全局变量注册正确性。"),
-    ("AFLplusplus/AFLplusplus", "AFL++", 2909, "模糊测试：QASan 对不透明 \x60FILE\x60 类型的 libc 兼容性", "覆盖率引导的模糊测试框架，由 AFL 演进而来，用于自动发现软件中的崩溃、内存错误及潜在漏洞。贡献涉及 QASan 的 libc 兼容性与 Frida 模式的覆盖率查询时序。"),
-    ("uutils/coreutils", "uutils/coreutils", 15716, "Rust 基础命令行工具：保留标准输入参数语义", "使用 Rust 重写 GNU coreutils 的跨平台项目，目标是在保持命令行行为兼容的同时改善可移植性与内存安全。贡献修复了 expand、unexpand 对标准输入参数的处理。"),
-    ("rustfs/rustfs", "RustFS", 9486, "S3 兼容对象存储：限制策略通配符匹配的最坏情况开销", "基于 Rust 的高性能 S3 兼容对象存储系统，面向大规模非结构化数据及对象存储生态。贡献限制了对抗性输入下访问策略通配符匹配的最坏情况开销。"),
+    ("vlang/v", "V", 35602, "标准库字符串替换：单字节查表与线性扫描", "V 编程语言标准库。单字节替换快速路径避免记录和排序匹配位置；仓库 PNG 的完整 Base64URL 解码基准从 948.8 降至 213.8 µs/次。"),
+    ("radareorg/radare2", "radare2", 28006, "ESIL 数据流图常量折叠：批量移除节点", "逆向工程框架。批量移除已消费节点、避免反复遍历图列表；另有支配树惰性构建、调试和程序分析修复。"),
+    ("util-linux/util-linux", "util-linux", 4687, "libmount：恢复共享库兼容性并保留挂载工具安全策略", "Linux 系统基础工具。将执行时 AT_SECURE 策略与共享库的当前凭据决策分离；新增公开 API mnt_context_set_restricted，保留命令行工具的原有保护。"),
+    ("morluto/rea", "rea", 10360, "反编译导出：保持元数据注释完整并限制处理开销", "修复 Unicode 分隔符和控制字符破坏导出文件头的问题，保留伪代码字节；超长诊断信息只处理可见前缀。"),
+    ("longbridge/nsh", "Nsh", 6804, "列表渲染：复用行的单元格布局", "复用列表中的单元格几何信息，减少重复布局计算。"),
+    ("AFLplusplus/AFLplusplus", "AFL++", 2909, "模糊测试：QASan 对不透明 FILE 类型的 libc 兼容性", "覆盖率引导的模糊测试框架。贡献涉及 QASan 的 libc 兼容性与 Frida 模式的覆盖率查询时序。"),
+    ("uutils/coreutils", "uutils/coreutils", 15716, "Rust 基础命令行工具：保留标准输入参数语义", "GNU coreutils 的 Rust 实现。修复 expand、unexpand 对标准输入参数的处理。"),
+    ("rustfs/rustfs", "RustFS", 9486, "S3 访问策略：补充通配符匹配回归测试", "S3 兼容对象存储。最终合并的是回归测试；匹配算法实现由维护者在另一 PR 中完成。"),
 )
 
 
