@@ -29,7 +29,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg">
-    <img src="./assets/contributions-light.svg" width="880" alt="外部贡献：93 个 PR，27 个已合并，41 个开放，25 个关闭未合并，52 个 PR 仓库，12 个 Issue">
+    <img src="./assets/contributions-light.svg" width="880" alt="外部贡献：93 个 PR，28 个已合并，40 个开放，25 个关闭未合并，52 个 PR 仓库，12 个 Issue">
   </picture>
 </a>
 
@@ -41,7 +41,7 @@
 
 | 上游项目 | 修复内容 | 代表 PR | 已合并 PR |
 | :--- | :--- | :--- | ---: |
-| [V](https://github.com/vlang/v) | 标准库字符串替换：单字节查表与线性扫描 | [#35602](https://github.com/vlang/v/pull/35602) | 2 |
+| [V](https://github.com/vlang/v) | 标准库字符串替换：单字节查表与线性扫描 | [#35602](https://github.com/vlang/v/pull/35602) | 3 |
 | [radare2](https://github.com/radareorg/radare2) | ESIL 数据流图常量折叠：批量移除节点 | [#28006](https://github.com/radareorg/radare2/pull/28006) | 5 |
 | [util-linux](https://github.com/util-linux/util-linux) | libmount：恢复共享库兼容性并保留挂载工具安全策略 | [#4687](https://github.com/util-linux/util-linux/pull/4687) | 2 |
 | [rea](https://github.com/morluto/rea) | 反编译导出：保持元数据注释完整并限制处理开销 | [#10360](https://github.com/morluto/rea/pull/10360) | 1 |
