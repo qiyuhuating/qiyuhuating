@@ -29,7 +29,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg">
-    <img src="./assets/contributions-light.svg" width="880" alt="外部贡献：93 个 PR，29 个已合并，39 个开放，25 个关闭未合并，52 个 PR 仓库，12 个 Issue">
+    <img src="./assets/contributions-light.svg" width="880" alt="外部贡献：94 个 PR，29 个已合并，40 个开放，25 个关闭未合并，52 个 PR 仓库，12 个 Issue">
   </picture>
 </a>
 
